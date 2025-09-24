@@ -3,10 +3,9 @@ import { RouterOutlet } from '@angular/router';
 import { TopMenuComponent } from "../../components/top-menu/top-menu.component";
 
 @Component({
-  selector: 'app-country-layout',
-  standalone: true,
-  imports: [RouterOutlet, TopMenuComponent],
-  templateUrl: './CountryLayout.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
+    selector: 'app-country-layout',
+    imports: [RouterOutlet, TopMenuComponent],
+    templateUrl: './CountryLayout.component.html',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class CountryLayoutComponent { }

@@ -3,10 +3,9 @@ import { CountryListComponent } from "../../components/country-list/country-list
 import { SearchInputComponent } from "../../components/search-input/search-input.component";
 
 @Component({
-  selector: 'app-by-region-page',
-  standalone: true,
-  imports: [CountryListComponent, SearchInputComponent],
-  templateUrl: './by-region-page.component.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
+    selector: 'app-by-region-page',
+    imports: [CountryListComponent, SearchInputComponent],
+    templateUrl: './by-region-page.component.html',
+    changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class ByRegionPageComponent { }
