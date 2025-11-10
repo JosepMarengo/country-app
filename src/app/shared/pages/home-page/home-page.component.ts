@@ -1,5 +1,5 @@
-import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Component, inject } from '@angular/core';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-home-page',
@@ -8,4 +8,5 @@ import { RouterLink } from '@angular/router';
   templateUrl: './home-page.component.html',
   
 })
-export class HomePageComponent { }
+export class HomePageComponent { 
+}
